@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T14:32:26.514Z",
+  "generatedAt": "2026-12-05T15:23:43.909Z",
   "cities": [
     {
       "Name": "Aba",
@@ -566,6 +566,13 @@
       "Latitude": 35.99403,
       "Longitude": -78.89862,
       "Country": "United States of America",
+      "Map Status": "Potential Future City"
+    },
+    {
+      "Name": "Edmonton",
+      "Latitude": 53.55014,
+      "Longitude": -113.46871,
+      "Country": "Canada",
       "Map Status": "Potential Future City"
     },
     {
