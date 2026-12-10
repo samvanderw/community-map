@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T20:18:00.073Z",
+  "generatedAt": "2026-12-10T22:12:54.264Z",
   "cities": [
     {
       "Name": "Aba",
@@ -1924,6 +1924,13 @@
       "Latitude": 0.569525,
       "Longitude": 34.558376,
       "Country": "Kenya",
+      "Map Status": "Potential Future City"
+    },
+    {
+      "Name": "Wendell",
+      "Latitude": 35.776,
+      "Longitude": -78.3677,
+      "Country": "United States of America",
       "Map Status": "Potential Future City"
     }
   ]
