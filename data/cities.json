@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T01:03:31.206Z",
+  "generatedAt": "2026-12-16T02:04:11.607Z",
   "cities": [
     {
       "Name": "Aba",
@@ -783,7 +783,7 @@
       "Latitude": -6.21462,
       "Longitude": 106.84513,
       "Country": "Indonesia",
-      "Map Status": "Potential Future City"
+      "Map Status": "Current City"
     },
     {
       "Name": "João Pessoa",
