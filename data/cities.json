@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:54:03.662Z",
+  "generatedAt": "2026-12-17T12:40:37.162Z",
   "cities": [
     {
       "Name": "Aba",
@@ -307,7 +307,7 @@
       "Latitude": 30.06263,
       "Longitude": 31.24967,
       "Country": "Egypt",
-      "Map Status": "Potential Future City"
+      "Map Status": "Current City"
     },
     {
       "Name": "Calgary",
@@ -553,6 +553,13 @@
       "Longitude": 9.70428,
       "Country": "Cameroon",
       "Map Status": "Potential Future City"
+    },
+    {
+      "Name": "Dubai",
+      "Latitude": 25.07725,
+      "Longitude": 55.30927,
+      "Country": "United Arab Emirates",
+      "Map Status": "Current City"
     },
     {
       "Name": "Dublin",
