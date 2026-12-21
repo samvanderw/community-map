@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:50:28.793Z",
+  "generatedAt": "2026-12-21T14:40:19.787Z",
   "cities": [
     {
       "Name": "Aba",
@@ -1917,13 +1917,6 @@
       "Latitude": -27.094585,
       "Longitude": -48.613472,
       "Country": "Brazil",
-      "Map Status": "Potential Future City"
-    },
-    {
-      "Name": "Maroochydore",
-      "Latitude": -26.6553,
-      "Longitude": 153.0932,
-      "Country": "Australia",
       "Map Status": "Potential Future City"
     },
     {
